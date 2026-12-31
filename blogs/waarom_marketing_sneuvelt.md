@@ -3,7 +3,7 @@ title: Waarom marketing vaak het eerste is dat sneuvelt.
 slug: waarom_marketing_sneuvelt
 description: Het is een herkenbaar patroon voor veel zelfstandige professionals en kleine ondernemers: je weet dat marketing belangrijk is, maar in de dagelijkse praktijk is het het eerste dat van de prioriteitenlijst verdwijnt. 
 publishedAt: 2026-12-31
-image: /checkoxes.png
+image: /checkboxes.png
 status: published
 ---
 # Waarom marketing vaak het eerste is dat sneuvelt.
